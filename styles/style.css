@@ -133,6 +133,7 @@ body {
     
     .cabecalho__menu {
         justify-content: center;
+        gap: 40px;
     }
 
     .apresentacao {
@@ -143,4 +144,6 @@ body {
     .apresentacao__conteudo {
         width: 100%;
     }
+
+
 }
